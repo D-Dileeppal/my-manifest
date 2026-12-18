@@ -3,7 +3,7 @@
 <manifest>
 
     <!-- ================================= -->
-    <!-- Evolution X Android 17           -->
+    <!-- LUNARIOS AOSP Android 17           -->
     <!-- Device: Motorola Moto G62 5G     -->
     <!-- Codename: Rhodei                 -->
     <!-- Maintainer: Dileep Pal            -->
@@ -65,9 +65,9 @@
 
     <!-- Dolby Audio -->
     <project
-        name="Evolution-X-Devices/hardware_dolby"
-        path="hardware/dolby"
-        remote="github"
-        revision="cnb" />
+       name="vendor_lunaris_dolby"
+    path="vendor/lunaris/dolby"
+    remote="lunaris"
+    revision="main" />
 
 </manifest>
