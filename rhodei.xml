@@ -64,9 +64,12 @@
 
     <!-- Dolby Audio -->
     <project
-       name="vendor_lunaris_dolby"
-    path="vendor/lunaris/dolby"
-    remote="lunaris"
-    revision="main" />
+      <!-- Sony Dolby Atmos Android 17 -->
+    <project
+        name="hardware_dolby"
+        path="hardware/dolby"
+        remote="dolby"
+        revision="sony-A17" />
+
 
 </manifest>
