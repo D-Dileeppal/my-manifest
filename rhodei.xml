@@ -7,10 +7,6 @@
         name="dileep"
         fetch="https://github.com/D-Dileeppal/" />
 
-    <remote
-        name="dolby"
-        fetch="https://github.com/swiitch-OFF-Lab/" />
-
     <!-- Rhodei Device Tree -->
     <project
         name="android_device_motorola_rhodei"
